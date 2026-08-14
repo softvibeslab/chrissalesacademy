@@ -33,7 +33,7 @@ Terminal:
 python3 scripts/validate_knowledge_base.py
 ```
 
-La misma validación se ejecuta automáticamente en GitHub Actions.
+Ejecuta esta validación antes de publicar cambios en el repositorio.
 
 ## Reglas esenciales
 
