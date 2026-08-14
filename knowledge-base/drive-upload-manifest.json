@@ -1,0 +1,121 @@
+{
+  "status": "success",
+  "folder_action": "existing",
+  "folder_id": "18Cw7qQWnTcTgX27H6UZX8NiyUGbaZQOU",
+  "folder_link": "https://drive.google.com/drive/folders/18Cw7qQWnTcTgX27H6UZX8NiyUGbaZQOU",
+  "uploaded_count": 10,
+  "verified_count": 10,
+  "remote_child_count": 10,
+  "files": [
+    {
+      "name": "00_FUENTE_DE_VERDAD.md",
+      "action": "updated",
+      "id": "1PYeZq9XyfHlNOwWIc117wWguzMiDIexv",
+      "link": "https://drive.google.com/file/d/1PYeZq9XyfHlNOwWIc117wWguzMiDIexv/view?usp=drivesdk",
+      "local_size": 3396,
+      "remote_size": 3396,
+      "local_md5": "2736d1a279951f525420f20d8292685d",
+      "remote_md5": "2736d1a279951f525420f20d8292685d",
+      "verified": true
+    },
+    {
+      "name": "01_PRODUCTO_Y_NEGOCIO.md",
+      "action": "updated",
+      "id": "1GClVZ9YXeN4TAqm6_HIyj-itC5lI4nfr",
+      "link": "https://drive.google.com/file/d/1GClVZ9YXeN4TAqm6_HIyj-itC5lI4nfr/view?usp=drivesdk",
+      "local_size": 26130,
+      "remote_size": 26130,
+      "local_md5": "54e6dfab18e4a1588e54b63b175eecc2",
+      "remote_md5": "54e6dfab18e4a1588e54b63b175eecc2",
+      "verified": true
+    },
+    {
+      "name": "02_VENTAS_COACHING_OPERACION.md",
+      "action": "updated",
+      "id": "12XlHZjupvVDfPgK1QWzVmvD17lqKvpHf",
+      "link": "https://drive.google.com/file/d/12XlHZjupvVDfPgK1QWzVmvD17lqKvpHf/view?usp=drivesdk",
+      "local_size": 4051,
+      "remote_size": 4051,
+      "local_md5": "ff32b8fa53b489d46f1259d33c8cf825",
+      "remote_md5": "ff32b8fa53b489d46f1259d33c8cf825",
+      "verified": true
+    },
+    {
+      "name": "03_MARCA_CONTENIDO_MEDIOS.md",
+      "action": "updated",
+      "id": "1dEQVOfd0WDQlzmzCCoj1Qd49g4FnATp1",
+      "link": "https://drive.google.com/file/d/1dEQVOfd0WDQlzmzCCoj1Qd49g4FnATp1/view?usp=drivesdk",
+      "local_size": 13319,
+      "remote_size": 13319,
+      "local_md5": "e29bf7dde8ba6ce85c21a5464633a18f",
+      "remote_md5": "e29bf7dde8ba6ce85c21a5464633a18f",
+      "verified": true
+    },
+    {
+      "name": "04_DECISIONES_ABIERTAS.md",
+      "action": "updated",
+      "id": "1F4nsV4uOLLyQmmasnxFjDBbot9FWkKG6",
+      "link": "https://drive.google.com/file/d/1F4nsV4uOLLyQmmasnxFjDBbot9FWkKG6/view?usp=drivesdk",
+      "local_size": 1586,
+      "remote_size": 1586,
+      "local_md5": "65d8a6a66baadfa8fd3f6f3e7ae65c59",
+      "remote_md5": "65d8a6a66baadfa8fd3f6f3e7ae65c59",
+      "verified": true
+    },
+    {
+      "name": "05_REGISTRO_DE_FUENTES.md",
+      "action": "updated",
+      "id": "1HWSU8EmsYbUh-7wuoDV1GiZ6Sb4538qV",
+      "link": "https://drive.google.com/file/d/1HWSU8EmsYbUh-7wuoDV1GiZ6Sb4538qV/view?usp=drivesdk",
+      "local_size": 2281,
+      "remote_size": 2281,
+      "local_md5": "2a60e6c60c869cb97c21f039a91d6dd4",
+      "remote_md5": "2a60e6c60c869cb97c21f039a91d6dd4",
+      "verified": true
+    },
+    {
+      "name": "06_GLOSARIO.md",
+      "action": "updated",
+      "id": "1-Mw-aKM6saU0VBOY6w4vK-_W_fPpKMpt",
+      "link": "https://drive.google.com/file/d/1-Mw-aKM6saU0VBOY6w4vK-_W_fPpKMpt/view?usp=drivesdk",
+      "local_size": 1509,
+      "remote_size": 1509,
+      "local_md5": "b8e60d44680bba95f63211f4c6e742f3",
+      "remote_md5": "b8e60d44680bba95f63211f4c6e742f3",
+      "verified": true
+    },
+    {
+      "name": "README.md",
+      "action": "updated",
+      "id": "1sCdHIwfm3q_wSPWGzrpoqdzO1XcH5uwB",
+      "link": "https://drive.google.com/file/d/1sCdHIwfm3q_wSPWGzrpoqdzO1XcH5uwB/view?usp=drivesdk",
+      "local_size": 2692,
+      "remote_size": 2692,
+      "local_md5": "1193432c22194f5fa3a7e678843cee38",
+      "remote_md5": "1193432c22194f5fa3a7e678843cee38",
+      "verified": true
+    },
+    {
+      "name": "drive-upload-manifest.json",
+      "action": "updated",
+      "id": "1X-bGBzChL3x6x3j8XtWifTZ63f2SAL7J",
+      "link": "https://drive.google.com/file/d/1X-bGBzChL3x6x3j8XtWifTZ63f2SAL7J/view?usp=drivesdk",
+      "local_size": 4467,
+      "remote_size": 4467,
+      "local_md5": "1f93a948ee519f2b1ac7977410b39eab",
+      "remote_md5": "1f93a948ee519f2b1ac7977410b39eab",
+      "verified": true
+    },
+    {
+      "name": "manifest.json",
+      "action": "updated",
+      "id": "12emFJP9OD-SrRx1bEsq4sSzYN7xx94jH",
+      "link": "https://drive.google.com/file/d/12emFJP9OD-SrRx1bEsq4sSzYN7xx94jH/view?usp=drivesdk",
+      "local_size": 1799,
+      "remote_size": 1799,
+      "local_md5": "22c3f536f7ad42205e323e4efef673a6",
+      "remote_md5": "22c3f536f7ad42205e323e4efef673a6",
+      "verified": true
+    }
+  ]
+}

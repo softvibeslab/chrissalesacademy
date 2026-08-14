@@ -1,0 +1,72 @@
+{
+  "name": "Sales Academy Knowledge Base",
+  "version": "1.0",
+  "language": "es",
+  "status": "active",
+  "updated": "2026-08-14",
+  "root": "knowledge-base",
+  "documents": [
+    {
+      "id": "readme",
+      "path": "README.md",
+      "authority": "canonical-index"
+    },
+    {
+      "id": "source-of-truth",
+      "path": "00_FUENTE_DE_VERDAD.md",
+      "authority": "canonical"
+    },
+    {
+      "id": "product-business",
+      "path": "01_PRODUCTO_Y_NEGOCIO.md",
+      "authority": "mixed-confirmed-proposed"
+    },
+    {
+      "id": "sales-coaching",
+      "path": "02_VENTAS_COACHING_OPERACION.md",
+      "authority": "mixed-confirmed-proposed"
+    },
+    {
+      "id": "brand-media",
+      "path": "03_MARCA_CONTENIDO_MEDIOS.md",
+      "authority": "mixed-confirmed-historical"
+    },
+    {
+      "id": "open-decisions",
+      "path": "04_DECISIONES_ABIERTAS.md",
+      "authority": "decision-register"
+    },
+    {
+      "id": "sources",
+      "path": "05_REGISTRO_DE_FUENTES.md",
+      "authority": "source-registry"
+    },
+    {
+      "id": "glossary",
+      "path": "06_GLOSARIO.md",
+      "authority": "canonical-terms"
+    },
+    {
+      "id": "asset-inventory",
+      "path": "07_INVENTARIO_DASHBOARDS_REPORTES_PRESENTACIONES.md",
+      "authority": "mixed-verified-historical"
+    }
+  ],
+  "mandatory_rules": [
+    "Use Sales Academy publicly",
+    "Spanish by default",
+    "Use plataforma and rep/representante",
+    "Smart Agent is sales-only",
+    "Never mix client data",
+    "Paid generation requires Chris approval",
+    "Historical pricing is not current pricing"
+  ],
+  "sensitive_data_included": false,
+  "drive": {
+    "folder_id": "18Cw7qQWnTcTgX27H6UZX8NiyUGbaZQOU",
+    "folder_link": "https://drive.google.com/drive/folders/18Cw7qQWnTcTgX27H6UZX8NiyUGbaZQOU",
+    "parent": "Sales Academy - Production Hub",
+    "verified_upload": "success",
+    "verified_file_count": 10
+  }
+}
